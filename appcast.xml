@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>krnr Dock</title>
+    <item>
+      <title>krnr Dock 0.4.0</title>
+      <pubDate>Sun, 29 Nov 2026 08:12:27 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Signed and notarized (Developer ID), automatic updates via Sparkle.</li><li>Maximized windows stop at the taskbar or dock.</li><li>Selectable overlay colors for light and dark mode, mode switcher in the menu bar menu.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Signiert und notarisiert (Developer ID), automatische Updates über Sparkle.</li><li>Maximierte Fenster enden an Taskleiste bzw. Dock.</li><li>Notch-Farben für hellen und dunklen Modus wählbar, Modus-Umschalter im Menüleisten-Menü.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.4.0/krnr-Dock-0.4.0.zip" type="application/octet-stream" sparkle:edSignature="X94x3ARPvDnnsEaKx/7iA7eelXUhGsqUHpc9H6o7FBo2G4fE4rwwbYXBxgqtT70f+govvpapiXv3d+lSSQKKDg==" length="1953609" />
+    </item>
+  </channel>
+</rss>
