@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.0</title>
-      <pubDate>Sun, 29 Nov 2026 17:55:41 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.1</title>
+      <pubDate>Mon, 30 Nov 2026 12:20:11 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>App switcher: hold ⌘Tab (or ⌥Tab), press Tab to step, release to switch – including windows (↓) and ⌘Q.</li><li>Overview search now also finds windows by title.</li><li>Badges (e.g. unread mail) in taskbar, dock and overview; apps bounce on new notifications.</li><li>Taskbar: window previews on hover, optional one button per window, running apps only on the display with their windows.</li><li>Launch feedback: apps pulse while starting.</li><li>Much lighter on battery: no constant polling, everything is event-driven.</li><li>New app icon.</li><li>New “Permissions” window: see and grant all permissions in one place (opens at launch if something is missing).</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>App-Switcher: ⌘Tab (oder ⌥Tab) halten, mit Tab blättern, loslassen wechselt – inklusive Fenster (↓) und ⌘Q.</li><li>Suche in der Übersicht findet jetzt auch Fenster nach Titel.</li><li>Badges (z. B. ungelesene Mails) in Taskleiste, Dock und Übersicht; Apps hüpfen bei neuen Meldungen.</li><li>Taskleiste: Fenster-Vorschau beim Zeigen, optional ein Knopf pro Fenster, laufende Apps nur auf dem Bildschirm mit ihren Fenstern.</li><li>Startanzeige: Apps pulsieren, während sie starten.</li><li>Deutlich akkuschonender: keine Dauer-Abfragen mehr, alles ereignisbasiert.</li><li>Eigenes App-Icon.</li><li>Neues Fenster „Berechtigungen“: alle Rechte auf einen Blick, direkt erteilen (öffnet sich beim Start, wenn etwas fehlt).</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.0/krnr-Dock-0.5.0.zip" type="application/octet-stream" sparkle:edSignature="L6J7x3rFC1tNzSdXbN4GshkZiK4iOgpqZuLi6Ysi367hFli+IOTQmMjZEbLgQndnJe9F6Mix77bUfGS3mlX1Cw==" length="2605776" />
+      <description><![CDATA[<ul><li>External displays: a marker at the top center shows where the overview opens (subtle or as a virtual notch, highlights while hovering).</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Externe Monitore: Markierung oben in der Mitte zeigt, wo die Übersicht per Maus aufgeht (dezent oder als virtuelle Notch, leuchtet beim Verweilen auf).</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.1/krnr-Dock-0.5.1.zip" type="application/octet-stream" sparkle:edSignature="CvhQqNxvxwqCOg0nVQoJF/rsLpdxo4fwkNEfF0n4EgeDe1DNkyqBU1JNeYS68JXOTSUck4eNsDePKuitIZcoDg==" length="2640717" />
     </item>
   </channel>
 </rss>
