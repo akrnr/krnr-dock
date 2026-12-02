@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.2</title>
-      <pubDate>Mon, 30 Nov 2026 13:15:12 +0000</pubDate>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.3</title>
+      <pubDate>Wed, 02 Dec 2026 09:55:36 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Overview: removed the window count above the icons – only the red notification badge is shown there now, like in the Dock.</li><li>More accurate window counting: invisible helper windows of browsers and Electron apps (e.g. ChatGPT) are no longer counted – also in the windows row and the dock dots.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Übersicht: Fensterzahl über den Icons entfernt – dort steht jetzt nur noch das rote Mitteilungs-Badge wie im Dock.</li><li>Fenster werden genauer gezählt: unsichtbare Hilfsfenster von Browsern und Electron-Apps (z. B. ChatGPT) zählen nicht mehr mit – auch in der Fenster-Zeile und bei den Punkten im Dock.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.2/krnr-Dock-0.5.2.zip" type="application/octet-stream" sparkle:edSignature="Vd5tsbsdJYKdZH/0SBq1rtn3YVxAWC8vQavW6vK/3Mv/DV7hMgWL2wnttLP/obwadTB+E3qs8loGFqAJNueiCQ==" length="2631075" />
+      <description><![CDATA[<ul><li>Overview: running apps in their own tinted area with a count.</li><li>The overview grows wider with more running apps (up to about 13 side by side); if they don&#x27;t all fit, the edge fades out and “+N” shows how many more there are.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Übersicht: offene Apps in einer eigenen, farbig hinterlegten Fläche mit Anzahl.</li><li>Die Übersicht wird mit mehr offenen Apps breiter (bis ca. 13 Apps nebeneinander); passen nicht alle hinein, blendet der Rand aus und „+N“ zeigt, wie viele noch folgen.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.3/krnr-Dock-0.5.3.zip" type="application/octet-stream" sparkle:edSignature="COJDdGeZSAuGAVo6piUEOXD6HG1aOaSHWP7voe+SOBXLDuPAuJBDJzNcD+5HF34fD6K3Mg/6rtpDmzb13WOWAg==" length="2653090" />
     </item>
   </channel>
 </rss>
