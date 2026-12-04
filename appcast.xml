@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.3</title>
-      <pubDate>Wed, 02 Dec 2026 09:55:36 +0000</pubDate>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.4</title>
+      <pubDate>Fri, 04 Dec 2026 15:35:10 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Overview: running apps in their own tinted area with a count.</li><li>The overview grows wider with more running apps (up to about 13 side by side); if they don&#x27;t all fit, the edge fades out and “+N” shows how many more there are.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Übersicht: offene Apps in einer eigenen, farbig hinterlegten Fläche mit Anzahl.</li><li>Die Übersicht wird mit mehr offenen Apps breiter (bis ca. 13 Apps nebeneinander); passen nicht alle hinein, blendet der Rand aus und „+N“ zeigt, wie viele noch folgen.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.3/krnr-Dock-0.5.3.zip" type="application/octet-stream" sparkle:edSignature="COJDdGeZSAuGAVo6piUEOXD6HG1aOaSHWP7voe+SOBXLDuPAuJBDJzNcD+5HF34fD6K3Mg/6rtpDmzb13WOWAg==" length="2653090" />
+      <description><![CDATA[<ul><li>The overview now floats: rounded on all corners and set slightly below the menu bar or notch. The previous docked style can be chosen in Settings › Notch › Shape.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Übersicht schwebt jetzt: rundum abgerundet und etwas unter Menüleiste bzw. Notch abgesetzt. Der bisherige angedockte Stil ist unter Einstellungen › Notch › Form wählbar.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.4/krnr-Dock-0.5.4.zip" type="application/octet-stream" sparkle:edSignature="MwaU62hk3eV5KFWApW+Iab/OxtGa/J1WGywk2FyFozPvtdVwAZp72/fGbtlpRjizBFg85aSIOuTq8X/9HecuCw==" length="2662471" />
     </item>
   </channel>
 </rss>
