@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.4</title>
-      <pubDate>Fri, 04 Dec 2026 15:35:10 +0000</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.5</title>
+      <pubDate>Fri, 04 Dec 2026 17:13:51 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The overview now floats: rounded on all corners and set slightly below the menu bar or notch. The previous docked style can be chosen in Settings › Notch › Shape.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Übersicht schwebt jetzt: rundum abgerundet und etwas unter Menüleiste bzw. Notch abgesetzt. Der bisherige angedockte Stil ist unter Einstellungen › Notch › Form wählbar.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.4/krnr-Dock-0.5.4.zip" type="application/octet-stream" sparkle:edSignature="MwaU62hk3eV5KFWApW+Iab/OxtGa/J1WGywk2FyFozPvtdVwAZp72/fGbtlpRjizBFg85aSIOuTq8X/9HecuCw==" length="2662471" />
+      <description><![CDATA[<ul><li>The hidden macOS Dock gets in the way less: Mission Control and Launchpad always show it, but now tiny and at a selectable edge (default left). Your own Dock settings come back when quitting.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Ausgeblendetes macOS-Dock stört weniger: Mission Control und Launchpad zeigen es zwangsläufig, jetzt aber winzig und an einem wählbaren Rand (Standard links). Beim Beenden kommen die eigenen Dock-Einstellungen zurück.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.5/krnr-Dock-0.5.5.zip" type="application/octet-stream" sparkle:edSignature="HQQ2Mt1dXzItXMuBnsVtx4+Ygp7mUluCV/kOE+4ojvv8crQ4CwUQ3bLv6OxxGxcifoxk0UQmLaz8UVGDtqjeCw==" length="2674870" />
     </item>
   </channel>
 </rss>
