@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.5</title>
-      <pubDate>Fri, 04 Dec 2026 17:13:51 +0000</pubDate>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.6</title>
+      <pubDate>Mon, 07 Dec 2026 07:05:58 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The hidden macOS Dock gets in the way less: Mission Control and Launchpad always show it, but now tiny and at a selectable edge (default left). Your own Dock settings come back when quitting.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Ausgeblendetes macOS-Dock stört weniger: Mission Control und Launchpad zeigen es zwangsläufig, jetzt aber winzig und an einem wählbaren Rand (Standard links). Beim Beenden kommen die eigenen Dock-Einstellungen zurück.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.5/krnr-Dock-0.5.5.zip" type="application/octet-stream" sparkle:edSignature="HQQ2Mt1dXzItXMuBnsVtx4+Ygp7mUluCV/kOE+4ojvv8crQ4CwUQ3bLv6OxxGxcifoxk0UQmLaz8UVGDtqjeCw==" length="2674870" />
+      <description><![CDATA[<ul><li>Reliable ⌘Tab: the switcher runs on its own thread and no longer falls through to the system switcher.</li><li>Smoother UI and menu: window counting happens in the background, hung apps no longer block krnr Dock.</li><li>No more shell or killall calls (quieter for endpoint protection such as Microsoft Defender).</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>⌘Tab zuverlässig: Der Umschalter läuft auf einem eigenen Thread und kann nicht mehr an den System-Umschalter „durchrutschen“.</li><li>Flüssigere Oberfläche und Menü: Fensterzählung im Hintergrund, hängende Apps blockieren krnr Dock nicht mehr.</li><li>Keine Shell- oder killall-Aufrufe mehr (unauffälliger für Endpoint-Schutz wie Microsoft Defender).</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.6/krnr-Dock-0.5.6.zip" type="application/octet-stream" sparkle:edSignature="0woTi/Q1bBH/gjGYWVtkLD6MNuYfEIPaHY0mHY15p+KB3XKiiqvGKBCSgZ1A5dP45CVkIreSDRG0w7IF128CBw==" length="2685823" />
     </item>
   </channel>
 </rss>
