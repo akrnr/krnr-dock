@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.6</title>
-      <pubDate>Mon, 07 Dec 2026 07:05:58 +0000</pubDate>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.7</title>
+      <pubDate>Mon, 07 Dec 2026 18:45:34 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.5.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Reliable ⌘Tab: the switcher runs on its own thread and no longer falls through to the system switcher.</li><li>Smoother UI and menu: window counting happens in the background, hung apps no longer block krnr Dock.</li><li>No more shell or killall calls (quieter for endpoint protection such as Microsoft Defender).</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>⌘Tab zuverlässig: Der Umschalter läuft auf einem eigenen Thread und kann nicht mehr an den System-Umschalter „durchrutschen“.</li><li>Flüssigere Oberfläche und Menü: Fensterzählung im Hintergrund, hängende Apps blockieren krnr Dock nicht mehr.</li><li>Keine Shell- oder killall-Aufrufe mehr (unauffälliger für Endpoint-Schutz wie Microsoft Defender).</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.6/krnr-Dock-0.5.6.zip" type="application/octet-stream" sparkle:edSignature="0woTi/Q1bBH/gjGYWVtkLD6MNuYfEIPaHY0mHY15p+KB3XKiiqvGKBCSgZ1A5dP45CVkIreSDRG0w7IF128CBw==" length="2685823" />
+      <description><![CDATA[<ul><li>⌘Tab heals itself: after sleep, unlock or app switches the switcher is checked and reconnected if needed.</li><li>The menu shows when an app&#x27;s Secure Input (e.g. terminal, password manager) blocks ⌘Tab – including the app name.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>⌘Tab heilt sich selbst: Nach Ruhezustand, Entsperren oder App-Wechsel wird der Umschalter geprüft und bei Bedarf neu verbunden.</li><li>Menü zeigt, wenn „Sichere Eingabe“ einer App (z. B. Terminal, Passwortmanager) ⌘Tab blockiert – inklusive App-Name.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.7/krnr-Dock-0.5.7.zip" type="application/octet-stream" sparkle:edSignature="QC3FbVEN6+YxgDCRtfmOn8kUADZIy2yzpwJBCcH6GPfaXg3XfEZ8geP4xtGoVDSPhrwGSlZZeVzrOJDU4KifBw==" length="2691418" />
     </item>
   </channel>
 </rss>
