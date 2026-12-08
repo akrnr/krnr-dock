@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.7</title>
-      <pubDate>Mon, 07 Dec 2026 18:45:34 +0000</pubDate>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>0.5.7</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.8</title>
+      <pubDate>Tue, 08 Dec 2026 19:26:09 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.5.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>⌘Tab heals itself: after sleep, unlock or app switches the switcher is checked and reconnected if needed.</li><li>The menu shows when an app&#x27;s Secure Input (e.g. terminal, password manager) blocks ⌘Tab – including the app name.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>⌘Tab heilt sich selbst: Nach Ruhezustand, Entsperren oder App-Wechsel wird der Umschalter geprüft und bei Bedarf neu verbunden.</li><li>Menü zeigt, wenn „Sichere Eingabe“ einer App (z. B. Terminal, Passwortmanager) ⌘Tab blockiert – inklusive App-Name.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.7/krnr-Dock-0.5.7.zip" type="application/octet-stream" sparkle:edSignature="QC3FbVEN6+YxgDCRtfmOn8kUADZIy2yzpwJBCcH6GPfaXg3XfEZ8geP4xtGoVDSPhrwGSlZZeVzrOJDU4KifBw==" length="2691418" />
+      <description><![CDATA[<ul><li>Context menu (right-click) in the overview stays open – the overlay no longer closes while the menu is active.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Kontextmenü (Rechtsklick) in der Übersicht bleibt offen – das Overlay schließt sich nicht mehr, während das Menü aktiv ist.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.8/krnr-Dock-0.5.8.zip" type="application/octet-stream" sparkle:edSignature="+P2snr7+VOy3YG//uY5e3WfFmsyPpgHic3wWX6xY5heC3CDgiMPbF4+uOoqhiwNzseoAdjd4gKCfdpgMqKabBg==" length="2693749" />
     </item>
   </channel>
 </rss>
