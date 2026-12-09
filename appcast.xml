@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.8</title>
-      <pubDate>Tue, 08 Dec 2026 19:26:09 +0000</pubDate>
-      <sparkle:version>27</sparkle:version>
-      <sparkle:shortVersionString>0.5.8</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.9</title>
+      <pubDate>Wed, 09 Dec 2026 07:35:52 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.5.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Context menu (right-click) in the overview stays open – the overlay no longer closes while the menu is active.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Kontextmenü (Rechtsklick) in der Übersicht bleibt offen – das Overlay schließt sich nicht mehr, während das Menü aktiv ist.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.8/krnr-Dock-0.5.8.zip" type="application/octet-stream" sparkle:edSignature="+P2snr7+VOy3YG//uY5e3WfFmsyPpgHic3wWX6xY5heC3CDgiMPbF4+uOoqhiwNzseoAdjd4gKCfdpgMqKabBg==" length="2693749" />
+      <description><![CDATA[<ul><li>Right-click menus (overview, taskbar, dock) are now native macOS menus and no longer close by themselves when something changes in the background.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Rechtsklick-Menüs (Übersicht, Taskleiste, Dock) sind jetzt echte macOS-Menüs und schließen sich nicht mehr von selbst, wenn sich im Hintergrund etwas ändert.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.9/krnr-Dock-0.5.9.zip" type="application/octet-stream" sparkle:edSignature="GDfLWiBg4SX752jov/BZgZuQ4HgeQyWGz6kxL08yQjPhc0G5AccwtlXhR3wexRNwzMzF0Gg231VoyapEmkoQDw==" length="2692347" />
     </item>
   </channel>
 </rss>
