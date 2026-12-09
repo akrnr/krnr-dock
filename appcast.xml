@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.10</title>
-      <pubDate>Wed, 09 Dec 2026 14:13:24 +0000</pubDate>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>0.5.10</sparkle:shortVersionString>
+      <title>krnr Dock 0.6.0</title>
+      <pubDate>Wed, 09 Dec 2026 20:43:10 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Right-click fixed: the menu is now opened directly by the window and arrives reliably; the overview and bar no longer close.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Rechtsklick repariert: Das Menü wird jetzt direkt vom Fenster geöffnet und kommt zuverlässig an; Übersicht und Leiste schließen sich dabei nicht mehr.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.10/krnr-Dock-0.5.10.zip" type="application/octet-stream" sparkle:edSignature="sqwza3TK/leWpLkfPLaPwZhs5t1DTOoIv1SkqlO3+F6077TKtDFdP370lf/C8FePh/fUFnYiXQ7tNNg32UU/Bg==" length="2711005" />
+      <description><![CDATA[<ul><li>New “Side” mode: a subtle line at the left or right screen edge. Hovering it slides out a narrow icon column – running apps on top, pinned below – that blends into the edge with rounded fillets like the notch. With window previews, badges and right-click menu.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Neuer Modus „Seite“: links oder rechts ein dezenter Strich am Bildschirmrand. Beim Zeigen darauf fährt eine schmale Icon-Spalte aus – geöffnete Apps oben, angeheftete darunter –, die wie die Notch mit runden Hohlkehlen in den Rand einläuft. Mit Fenster-Vorschau, Badges und Rechtsklick-Menü.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.6.0/krnr-Dock-0.6.0.zip" type="application/octet-stream" sparkle:edSignature="zgovR+gJf1XA1Usvh/Ev4kw+diiyApAR/u8UfIuoYOtVnEPogjUFZIJhD7zvqAiQ1yWgFHxggEh0GodVe4YCAA==" length="2819992" />
     </item>
   </channel>
 </rss>
