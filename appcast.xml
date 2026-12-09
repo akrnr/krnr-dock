@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.5.9</title>
-      <pubDate>Wed, 09 Dec 2026 07:35:52 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>0.5.9</sparkle:shortVersionString>
+      <title>krnr Dock 0.5.10</title>
+      <pubDate>Wed, 09 Dec 2026 14:13:24 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.5.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Right-click menus (overview, taskbar, dock) are now native macOS menus and no longer close by themselves when something changes in the background.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Rechtsklick-Menüs (Übersicht, Taskleiste, Dock) sind jetzt echte macOS-Menüs und schließen sich nicht mehr von selbst, wenn sich im Hintergrund etwas ändert.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.9/krnr-Dock-0.5.9.zip" type="application/octet-stream" sparkle:edSignature="GDfLWiBg4SX752jov/BZgZuQ4HgeQyWGz6kxL08yQjPhc0G5AccwtlXhR3wexRNwzMzF0Gg231VoyapEmkoQDw==" length="2692347" />
+      <description><![CDATA[<ul><li>Right-click fixed: the menu is now opened directly by the window and arrives reliably; the overview and bar no longer close.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Rechtsklick repariert: Das Menü wird jetzt direkt vom Fenster geöffnet und kommt zuverlässig an; Übersicht und Leiste schließen sich dabei nicht mehr.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.5.10/krnr-Dock-0.5.10.zip" type="application/octet-stream" sparkle:edSignature="sqwza3TK/leWpLkfPLaPwZhs5t1DTOoIv1SkqlO3+F6077TKtDFdP370lf/C8FePh/fUFnYiXQ7tNNg32UU/Bg==" length="2711005" />
     </item>
   </channel>
 </rss>
