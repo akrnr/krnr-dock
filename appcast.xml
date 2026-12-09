@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.7.0</title>
-      <pubDate>Wed, 09 Dec 2026 22:25:21 +0000</pubDate>
-      <sparkle:version>39</sparkle:version>
-      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.7.1</title>
+      <pubDate>Wed, 09 Dec 2026 23:30:55 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Dock mode merges into “Side”: the side bar is now also available at the bottom. Existing Dock mode users are moved to “Side, bottom” with their settings.</li><li>Side takes over the Dock settings: Trash, app grid button, “Only show when pointing at the edge” (off = always visible), keep maximized windows clear (bottom) and “only this display&#x27;s apps”.</li><li>Window preview: adjustable delay and size; at the side bar it docks directly – same color, with rounded joins.</li><li>Side: mark running apps with a dot or a subtle line.</li><li>Side: clicking the line at the edge opens the bar right away.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Dock-Modus geht in „Seite“ auf: Die Seitenleiste gibt es jetzt auch unten. Wer bisher den Dock-Modus genutzt hat, bekommt automatisch „Seite unten“ mit seinen Einstellungen.</li><li>Seite übernimmt die Dock-Einstellungen: Papierkorb, App-Raster-Knopf, „Nur beim Zeigen auf den Rand einblenden“ (aus = immer sichtbar), Platz für maximierte Fenster (unten) und „nur Apps dieses Bildschirms“.</li><li>Fenster-Vorschau: Verzögerung und Größe einstellbar; an der Seitenleiste dockt sie direkt an – gleiche Farbe, mit runden Übergängen.</li><li>Seite: laufende Apps wahlweise mit Punkt oder dezentem Strich markieren.</li><li>Seite: Klick auf den Strich am Rand öffnet die Leiste sofort.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.7.0/krnr-Dock-0.7.0.zip" type="application/octet-stream" sparkle:edSignature="42Ckz2xWTEybGU3ihxYQUHEkxVWJwxhIuoCdiXc+niI6y0RwBentbbL3BlKcV7qf713Gc2GDh8a01bOtvysaCQ==" length="2873273" />
+      <description><![CDATA[<ul><li>More modern notch overview: headings as a thin full-width rule, running apps only subtly outlined, running dots replaced by a line on the focused app only.</li><li>App names in the overview are optional: by default only on hover and for the selected app (Settings › Notch).</li><li>Running apps without names (name as tooltip) and centered in their frame.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Notch-Übersicht moderner: Überschriften als feine Linie über die ganze Breite, geöffnete Apps nur noch dezent umrandet, Laufend-Punkte durch eine Linie nur bei der App mit Fenster-Fokus ersetzt.</li><li>App-Namen in der Übersicht optional: standardmäßig nur beim Zeigen und bei der ausgewählten App (Einstellungen › Notch).</li><li>Geöffnete Apps ohne Namen (Name als Tooltip) und mittig im Rahmen.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.7.1/krnr-Dock-0.7.1.zip" type="application/octet-stream" sparkle:edSignature="VxWdgtdVoMYWKiRd7RUWPr3MJE6I0ybS3Hi2a/qp9OklrhgZLmnnY/epeUZNcdS/Ce0wvMntG4kCsD8CY1S0AQ==" length="2887395" />
     </item>
   </channel>
 </rss>
