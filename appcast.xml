@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.6.0</title>
-      <pubDate>Wed, 09 Dec 2026 20:43:10 +0000</pubDate>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.7.0</title>
+      <pubDate>Wed, 09 Dec 2026 22:25:21 +0000</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>New “Side” mode: a subtle line at the left or right screen edge. Hovering it slides out a narrow icon column – running apps on top, pinned below – that blends into the edge with rounded fillets like the notch. With window previews, badges and right-click menu.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Neuer Modus „Seite“: links oder rechts ein dezenter Strich am Bildschirmrand. Beim Zeigen darauf fährt eine schmale Icon-Spalte aus – geöffnete Apps oben, angeheftete darunter –, die wie die Notch mit runden Hohlkehlen in den Rand einläuft. Mit Fenster-Vorschau, Badges und Rechtsklick-Menü.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.6.0/krnr-Dock-0.6.0.zip" type="application/octet-stream" sparkle:edSignature="zgovR+gJf1XA1Usvh/Ev4kw+diiyApAR/u8UfIuoYOtVnEPogjUFZIJhD7zvqAiQ1yWgFHxggEh0GodVe4YCAA==" length="2819992" />
+      <description><![CDATA[<ul><li>Dock mode merges into “Side”: the side bar is now also available at the bottom. Existing Dock mode users are moved to “Side, bottom” with their settings.</li><li>Side takes over the Dock settings: Trash, app grid button, “Only show when pointing at the edge” (off = always visible), keep maximized windows clear (bottom) and “only this display&#x27;s apps”.</li><li>Window preview: adjustable delay and size; at the side bar it docks directly – same color, with rounded joins.</li><li>Side: mark running apps with a dot or a subtle line.</li><li>Side: clicking the line at the edge opens the bar right away.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Dock-Modus geht in „Seite“ auf: Die Seitenleiste gibt es jetzt auch unten. Wer bisher den Dock-Modus genutzt hat, bekommt automatisch „Seite unten“ mit seinen Einstellungen.</li><li>Seite übernimmt die Dock-Einstellungen: Papierkorb, App-Raster-Knopf, „Nur beim Zeigen auf den Rand einblenden“ (aus = immer sichtbar), Platz für maximierte Fenster (unten) und „nur Apps dieses Bildschirms“.</li><li>Fenster-Vorschau: Verzögerung und Größe einstellbar; an der Seitenleiste dockt sie direkt an – gleiche Farbe, mit runden Übergängen.</li><li>Seite: laufende Apps wahlweise mit Punkt oder dezentem Strich markieren.</li><li>Seite: Klick auf den Strich am Rand öffnet die Leiste sofort.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.7.0/krnr-Dock-0.7.0.zip" type="application/octet-stream" sparkle:edSignature="42Ckz2xWTEybGU3ihxYQUHEkxVWJwxhIuoCdiXc+niI6y0RwBentbbL3BlKcV7qf713Gc2GDh8a01bOtvysaCQ==" length="2873273" />
     </item>
   </channel>
 </rss>
