@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.7.1</title>
-      <pubDate>Wed, 09 Dec 2026 23:30:55 +0000</pubDate>
-      <sparkle:version>41</sparkle:version>
-      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <title>krnr Dock 0.7.2</title>
+      <pubDate>Wed, 09 Dec 2026 23:41:31 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>More modern notch overview: headings as a thin full-width rule, running apps only subtly outlined, running dots replaced by a line on the focused app only.</li><li>App names in the overview are optional: by default only on hover and for the selected app (Settings › Notch).</li><li>Running apps without names (name as tooltip) and centered in their frame.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Notch-Übersicht moderner: Überschriften als feine Linie über die ganze Breite, geöffnete Apps nur noch dezent umrandet, Laufend-Punkte durch eine Linie nur bei der App mit Fenster-Fokus ersetzt.</li><li>App-Namen in der Übersicht optional: standardmäßig nur beim Zeigen und bei der ausgewählten App (Einstellungen › Notch).</li><li>Geöffnete Apps ohne Namen (Name als Tooltip) und mittig im Rahmen.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.7.1/krnr-Dock-0.7.1.zip" type="application/octet-stream" sparkle:edSignature="VxWdgtdVoMYWKiRd7RUWPr3MJE6I0ybS3Hi2a/qp9OklrhgZLmnnY/epeUZNcdS/Ce0wvMntG4kCsD8CY1S0AQ==" length="2887395" />
+      <description><![CDATA[<ul><li>Notch overview: removed the frame around running apps.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Notch-Übersicht: Rahmen um die geöffneten Apps entfernt.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.7.2/krnr-Dock-0.7.2.zip" type="application/octet-stream" sparkle:edSignature="HBrnvqkAtWu0grplh5dNX2n1uhOHf7hAIgmZbv5sNrlpVjJ0MWtsII1s2lBYGYV8lXpvjpEYqFJVie1IuFjXBA==" length="2884275" />
     </item>
   </channel>
 </rss>
