@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.8.0</title>
-      <pubDate>Thu, 10 Dec 2026 14:20:03 +0000</pubDate>
-      <sparkle:version>47</sparkle:version>
-      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.8.1</title>
+      <pubDate>Thu, 10 Dec 2026 20:19:55 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Pin files and folders like in the macOS Dock: drop them onto the bar or add them in Settings › Pinned. “Downloads” is included from the start.</li><li>Folders open as a stack (newest first) – docked to the side bar, with “Open in Finder”. Files can be dragged out of the stack.</li><li>Notch: “Quit all” for running apps (second click confirms). Finder stays open, only its windows are closed.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Dateien und Ordner anheften wie im macOS-Dock: einfach auf die Leiste ziehen oder in den Einstellungen › Angeheftet hinzufügen. „Downloads“ ist von Anfang an dabei.</li><li>Ordner öffnen sich als Stapel (neueste zuerst) – an der Seitenleiste angedockt, mit „Im Finder öffnen“. Dateien lassen sich aus dem Stapel herausziehen.</li><li>Notch: „Alle beenden“ bei den geöffneten Apps (zweiter Klick bestätigt). Der Finder bleibt offen, nur seine Fenster werden geschlossen.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.8.0/krnr-Dock-0.8.0.zip" type="application/octet-stream" sparkle:edSignature="g+HOyAEdVU3JI8x8FvZVWbonxveDEfq7VxS5nMEOWidG+Ve26BG9Q/21M8TnMCnj0NUfLZz9a5GJgLUsJ0IBDA==" length="3085671" />
+      <description><![CDATA[<ul><li>Notch: pinned files and folders show their name like apps; the hover highlight is no longer clipped.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Notch: Angeheftete Dateien und Ordner zeigen ihren Namen wie die Apps; die Hervorhebung beim Zeigen wird nicht mehr abgeschnitten.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.8.1/krnr-Dock-0.8.1.zip" type="application/octet-stream" sparkle:edSignature="texHIfUQFob1IIr2efMW8Vya+osFCgBa6gL20v/nI+2PSvLjgwsVYX3tgA1mku1F+LCW9tGD628LsDrRkcVmDw==" length="3089500" />
     </item>
   </channel>
 </rss>
