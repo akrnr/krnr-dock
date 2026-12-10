@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.7.2</title>
-      <pubDate>Wed, 09 Dec 2026 23:41:31 +0000</pubDate>
-      <sparkle:version>42</sparkle:version>
-      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+      <title>krnr Dock 0.8.0</title>
+      <pubDate>Thu, 10 Dec 2026 14:20:03 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Notch overview: removed the frame around running apps.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Notch-Übersicht: Rahmen um die geöffneten Apps entfernt.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.7.2/krnr-Dock-0.7.2.zip" type="application/octet-stream" sparkle:edSignature="HBrnvqkAtWu0grplh5dNX2n1uhOHf7hAIgmZbv5sNrlpVjJ0MWtsII1s2lBYGYV8lXpvjpEYqFJVie1IuFjXBA==" length="2884275" />
+      <description><![CDATA[<ul><li>Pin files and folders like in the macOS Dock: drop them onto the bar or add them in Settings › Pinned. “Downloads” is included from the start.</li><li>Folders open as a stack (newest first) – docked to the side bar, with “Open in Finder”. Files can be dragged out of the stack.</li><li>Notch: “Quit all” for running apps (second click confirms). Finder stays open, only its windows are closed.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Dateien und Ordner anheften wie im macOS-Dock: einfach auf die Leiste ziehen oder in den Einstellungen › Angeheftet hinzufügen. „Downloads“ ist von Anfang an dabei.</li><li>Ordner öffnen sich als Stapel (neueste zuerst) – an der Seitenleiste angedockt, mit „Im Finder öffnen“. Dateien lassen sich aus dem Stapel herausziehen.</li><li>Notch: „Alle beenden“ bei den geöffneten Apps (zweiter Klick bestätigt). Der Finder bleibt offen, nur seine Fenster werden geschlossen.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.8.0/krnr-Dock-0.8.0.zip" type="application/octet-stream" sparkle:edSignature="g+HOyAEdVU3JI8x8FvZVWbonxveDEfq7VxS5nMEOWidG+Ve26BG9Q/21M8TnMCnj0NUfLZz9a5GJgLUsJ0IBDA==" length="3085671" />
     </item>
   </channel>
 </rss>
