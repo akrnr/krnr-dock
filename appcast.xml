@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.8.1</title>
-      <pubDate>Thu, 10 Dec 2026 20:19:55 +0000</pubDate>
-      <sparkle:version>49</sparkle:version>
-      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <title>krnr Dock 0.9.0</title>
+      <pubDate>Fri, 11 Dec 2026 08:36:58 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Notch: pinned files and folders show their name like apps; the hover highlight is no longer clipped.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Notch: Angeheftete Dateien und Ordner zeigen ihren Namen wie die Apps; die Hervorhebung beim Zeigen wird nicht mehr abgeschnitten.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.8.1/krnr-Dock-0.8.1.zip" type="application/octet-stream" sparkle:edSignature="texHIfUQFob1IIr2efMW8Vya+osFCgBa6gL20v/nI+2PSvLjgwsVYX3tgA1mku1F+LCW9tGD628LsDrRkcVmDw==" length="3089500" />
+      <description><![CDATA[<ul><li>New: AI usage for Claude, ChatGPT Business/Enterprise (Codex limits) and GitHub Copilot – several accounts per provider, with remaining quota and next reset. Set up in Settings › AI Usage; shown as a row in the notch overview and as a tile in the side bar.</li><li>krnr Dock stores no tokens for this; it reads the official CLI&#x27;s login (claude, codex, gh) in the chosen profile folder on each fetch. Fetched only when opening, at most every 3 minutes.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Neu: KI-Nutzung für Claude, ChatGPT Business/Enterprise (Codex-Limits) und GitHub Copilot – mehrere Accounts je Anbieter, mit verbleibendem Kontingent und nächstem Reset. Einrichten unter Einstellungen › KI-Nutzung; Anzeige als eigene Zeile in der Notch-Übersicht und als Kachel in der Seitenleiste.</li><li>krnr Dock speichert dafür keine Tokens, sondern liest bei jeder Abfrage den Login der offiziellen CLI (claude, codex, gh) im gewählten Profil-Ordner. Abgefragt wird nur beim Öffnen, höchstens alle 3 Minuten.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.9.0/krnr-Dock-0.9.0.zip" type="application/octet-stream" sparkle:edSignature="OnflbF0hYp+S+y4e0fS/Vsqg0m8f6yZv+aj4bxGWnpDZhl4c2SxzAjB7w4BV5HxArwY4up4rFgF/8WkGejb7AA==" length="3404060" />
     </item>
   </channel>
 </rss>
