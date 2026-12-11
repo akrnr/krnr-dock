@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.9.1</title>
-      <pubDate>Fri, 11 Dec 2026 09:52:09 +0000</pubDate>
-      <sparkle:version>51</sparkle:version>
-      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <title>krnr Dock 0.9.2</title>
+      <pubDate>Fri, 11 Dec 2026 10:21:00 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>AI usage/Copilot: the GitHub login is now obtained via `gh auth token` (works with keychain and hosts.yml); errors name what was checked.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>KI-Nutzung/Copilot: Der GitHub-Login wird jetzt über `gh auth token` geholt (funktioniert mit Schlüsselbund und hosts.yml); Fehlermeldungen nennen, was geprüft wurde.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.9.1/krnr-Dock-0.9.1.zip" type="application/octet-stream" sparkle:edSignature="sL0cc+TKlhB8VX1sLO1ycuIQnNFe0TRRg5hO9md1unB13S3Xl4zJlGen8KOpVg2tZOJiLsaOkXquAlYxYUaBAg==" length="3410592" />
+      <description><![CDATA[<ul><li>AI usage/Copilot: GitHub Enterprise hosts (company.ghe.com, GitHub Enterprise Server) are detected; host can be set optionally.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>KI-Nutzung/Copilot: GitHub-Enterprise-Hosts (firma.ghe.com, GitHub Enterprise Server) werden erkannt; Host optional einstellbar.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.9.2/krnr-Dock-0.9.2.zip" type="application/octet-stream" sparkle:edSignature="nINNBKaJWJ3wFcTzpbdGWXa13gkqzyFEeO7Ge0WqSO6NLXhPG8oS+H/XTuI0tlcki5hEokyg2q87rRAFrj4+DA==" length="3417902" />
     </item>
   </channel>
 </rss>
