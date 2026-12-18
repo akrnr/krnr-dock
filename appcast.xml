@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.9.3</title>
-      <pubDate>Mon, 14 Dec 2026 05:49:20 +0000</pubDate>
-      <sparkle:version>53</sparkle:version>
-      <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
+      <title>krnr Dock 0.9.4</title>
+      <pubDate>Fri, 18 Dec 2026 13:58:17 +0000</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>AI usage: if a CLI login has just expired (e.g. the Claude session token when `claude` hasn&#x27;t run for a while), the last values stay with “As of &lt;time&gt;” instead of disappearing. Last values also survive a restart.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>KI-Nutzung: Ist ein CLI-Login gerade abgelaufen (z. B. Claude-Sitzungs-Token, wenn `claude` länger nicht lief), bleiben die letzten Werte mit „Stand &lt;Uhrzeit&gt;“ stehen, statt zu verschwinden. Die letzten Werte überstehen auch einen Neustart.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.9.3/krnr-Dock-0.9.3.zip" type="application/octet-stream" sparkle:edSignature="+s3X9sliGNnhnhB5XlTeLoEpx2B9KDrntPw1StaYI5PCb7369c9Kv7djOEefGhEk4zpfOyF27iTLrItuxHEcBw==" length="3443669" />
+      <description><![CDATA[<ul><li>Updated the Sparkle update framework to 2.11.0 (security and macOS 27 fixes).</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Update-Framework Sparkle auf 2.11.0 aktualisiert (Sicherheits- und macOS-27-Korrekturen).</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.9.4/krnr-Dock-0.9.4.zip" type="application/octet-stream" sparkle:edSignature="WVExmd9+JTo9MgMpps3d1RH9gxJdiHxSTqueaTqfj/JhlF9TkrzHU6vOBfdh1G0jeyUjTaKrwxmaEQPLmBhTAQ==" length="3509088" />
     </item>
   </channel>
 </rss>
