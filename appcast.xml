@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.10.1</title>
-      <pubDate>Sat, 19 Dec 2026 12:13:18 +0000</pubDate>
-      <sparkle:version>65</sparkle:version>
-      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+      <title>krnr Dock 0.10.2</title>
+      <pubDate>Sat, 19 Dec 2026 12:28:34 +0000</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Fixed a crash when typing in the search (Spotlight file search with a single word).</li><li>File search runs fully in the background, ranks name matches first and hides build, vendor and library folders. Calculations no longer trigger a file search.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Absturz beim Tippen in der Suche behoben (Spotlight-Dateisuche mit einem Suchwort).</li><li>Dateisuche läuft komplett im Hintergrund, zeigt Namens-Treffer zuerst und blendet Build-, Vendor- und Bibliotheksordner aus. Rechnungen lösen keine Dateisuche mehr aus.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.1/krnr-Dock-0.10.1.zip" type="application/octet-stream" sparkle:edSignature="NeqB4ko5CPaN7Z1yjYCVaMAtw0venEjEsJF+xiN4v3O5YfUXj6C1e+PCa2WD+VgP+ra0kWakaeGb/qbiD7ZbAw==" length="3776396" />
+      <description><![CDATA[<ul><li>File search now also finds files in OneDrive, Google Drive and iCloud Drive.</li><li>Settings › Search: check and request access to Desktop, Documents and Downloads, plus a diagnostic showing how many hits Spotlight returned.</li><li>Bilingual search: system commands match in English and German (“lock” or “sperren”), the calculator understands “15% of 80” and “15% von 80”.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Dateisuche findet jetzt auch Dateien in OneDrive, Google Drive und iCloud Drive.</li><li>Einstellungen › Suche: Zugriff auf Schreibtisch, Dokumente und Downloads prüfen und anfragen, plus Diagnose, wie viele Treffer Spotlight geliefert hat.</li><li>Suche zweisprachig: Systembefehle findet man auf Deutsch und Englisch („sperren“ oder „lock“), Rechner versteht „15% von 80“ und „15% of 80“.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.2/krnr-Dock-0.10.2.zip" type="application/octet-stream" sparkle:edSignature="w7isJfQTa8zJLvwUfp1VBAUv7ruc2nra9JZRtfOYfMzNFHAAJFa4YY7oRQIZxkT224Vo/wR3FEuJAq/dMu8qDQ==" length="3815463" />
     </item>
   </channel>
 </rss>
