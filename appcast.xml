@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.10.2</title>
-      <pubDate>Sat, 19 Dec 2026 12:28:34 +0000</pubDate>
-      <sparkle:version>69</sparkle:version>
-      <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
+      <title>krnr Dock 0.10.3</title>
+      <pubDate>Sat, 19 Dec 2026 12:46:40 +0000</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>File search now also finds files in OneDrive, Google Drive and iCloud Drive.</li><li>Settings › Search: check and request access to Desktop, Documents and Downloads, plus a diagnostic showing how many hits Spotlight returned.</li><li>Bilingual search: system commands match in English and German (“lock” or “sperren”), the calculator understands “15% of 80” and “15% von 80”.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Dateisuche findet jetzt auch Dateien in OneDrive, Google Drive und iCloud Drive.</li><li>Einstellungen › Suche: Zugriff auf Schreibtisch, Dokumente und Downloads prüfen und anfragen, plus Diagnose, wie viele Treffer Spotlight geliefert hat.</li><li>Suche zweisprachig: Systembefehle findet man auf Deutsch und Englisch („sperren“ oder „lock“), Rechner versteht „15% von 80“ und „15% of 80“.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.2/krnr-Dock-0.10.2.zip" type="application/octet-stream" sparkle:edSignature="w7isJfQTa8zJLvwUfp1VBAUv7ruc2nra9JZRtfOYfMzNFHAAJFa4YY7oRQIZxkT224Vo/wR3FEuJAq/dMu8qDQ==" length="3815463" />
+      <description><![CDATA[<ul><li>File search now works like Spotlight: name matches (word start) first, then content matches, sorted by last used.</li><li>New optional permission Full Disk Access: lets the search find files in OneDrive, Google Drive, iCloud Drive and protected folders. Without it, the result list shows a hint.</li><li>Permissions page and Settings › Search tidied up: more compact, details as tooltips, script format in a help popover.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Dateisuche arbeitet jetzt wie Spotlight: Treffer im Namen (Wortanfang) zuerst, danach Treffer im Inhalt, sortiert nach zuletzt benutzt.</li><li>Neue optionale Berechtigung Festplattenvollzugriff: Damit findet die Suche auch Dateien in OneDrive, Google Drive, iCloud Drive und geschützten Ordnern. Fehlt sie, zeigt die Ergebnisliste einen Hinweis.</li><li>Berechtigungsseite und Einstellungen › Suche aufgeräumt: kompakter, Details als Tooltip, Skript-Format als Hilfe-Popover.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.3/krnr-Dock-0.10.3.zip" type="application/octet-stream" sparkle:edSignature="+MOhKab7oajPuioPlrQoN3Rh4kBneGAOLIpHWedyGBzzzo7i4vmQpPcrnis7Fj4H5NltLry5GT7lbR2L8EMfDQ==" length="3844812" />
     </item>
   </channel>
 </rss>
