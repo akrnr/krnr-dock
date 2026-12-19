@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.11.0</title>
-      <pubDate>Sat, 19 Dec 2026 13:08:23 +0000</pubDate>
-      <sparkle:version>74</sparkle:version>
-      <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.12.0</title>
+      <pubDate>Sat, 19 Dec 2026 14:16:58 +0000</pubDate>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The switcher can step through windows instead of apps: Settings › Notch › Switcher › “Switches between: Windows”. ⌘Tab then shows all windows, most recent first.</li><li>Dedicated search shortcut – including ⌘Space instead of Spotlight (presets menu next to the shortcut, needs Accessibility).</li><li>Found files get a “Folder” button next to the row that opens their location in Finder.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Switcher kann jetzt durch Fenster statt Apps blättern: Einstellungen › Notch › Switcher › „Wechselt zwischen: Fenster“. ⌘Tab zeigt dann alle Fenster, zuletzt benutzte zuerst.</li><li>Eigenes Tastenkürzel für die Suche – auch ⌘Leertaste statt Spotlight (Vorgaben-Menü neben dem Kürzel, braucht Bedienungshilfen).</li><li>Gefundene Dateien haben neben der Zeile einen Knopf „Ordner“, der den Speicherort im Finder öffnet.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.11.0/krnr-Dock-0.11.0.zip" type="application/octet-stream" sparkle:edSignature="oWUlb/4QLL8cZSlKVg61f2PvyMO6YIfiV4LbnZfHPWBL2ldjKFqh7oNAObuP23gs4ydbjP2ZFYm7QduBfYDBAA==" length="3884154" />
+      <description><![CDATA[<ul><li>Clipboard history: ⇧⌘V opens its own window with recently copied text, links, colors, images and files – searchable, filterable by type, with preview.</li><li>Select just part of the preview to paste or copy only that. ↵ pastes into the active app, ⌘↵ copies, ⇧⌘P pins, ⌘⌫ deletes.</li><li>Stored encrypted on this Mac only; password managers and confidential content are never recorded. Settings › Clipboard (shortcut, retention, excluded apps). Also available from the search (“Clipboard”).</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Zwischenablage-Verlauf: ⇧⌘V öffnet ein eigenes Fenster mit den zuletzt kopierten Texten, Links, Farben, Bildern und Dateien – durchsuchbar, nach Typ filterbar, mit Vorschau.</li><li>In der Vorschau lässt sich auch nur ein Teil markieren und einfügen oder kopieren. ↵ fügt direkt in die aktive App ein, ⌘↵ kopiert, ⇧⌘P heftet an, ⌘⌫ löscht.</li><li>Verschlüsselt nur auf diesem Mac gespeichert, Passwort-Manager und vertrauliche Inhalte werden nie aufgezeichnet. Einstellungen › Zwischenablage (Kürzel, Aufbewahrung, ausgeschlossene Apps). Auch über die Suche erreichbar („Zwischenablage“).</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.12.0/krnr-Dock-0.12.0.zip" type="application/octet-stream" sparkle:edSignature="GYyzhwJU5iMEbikIsTe0EInJkZ1P9YLAkLgvC8IsVMgUF0XOdNqX44q4gP2cX8p7InK9i0+2OXmVOgl3yfugDQ==" length="4236457" />
     </item>
   </channel>
 </rss>
