@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.9.4</title>
-      <pubDate>Fri, 18 Dec 2026 13:58:17 +0000</pubDate>
-      <sparkle:version>56</sparkle:version>
-      <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+      <title>krnr Dock 0.10.0</title>
+      <pubDate>Sat, 19 Dec 2026 11:43:04 +0000</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Updated the Sparkle update framework to 2.11.0 (security and macOS 27 fixes).</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Update-Framework Sparkle auf 2.11.0 aktualisiert (Sicherheits- und macOS-27-Korrekturen).</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.9.4/krnr-Dock-0.9.4.zip" type="application/octet-stream" sparkle:edSignature="WVExmd9+JTo9MgMpps3d1RH9gxJdiHxSTqueaTqfj/JhlF9TkrzHU6vOBfdh1G0jeyUjTaKrwxmaEQPLmBhTAQ==" length="3509088" />
+      <description><![CDATA[<ul><li>Raycast-style search: typing in the overview shows a result list with calculator &amp; units (3*17, 5 km in mi), system commands (Lock, Sleep, Display off, Empty Trash, Dark Mode, Restart …), matching windows and Spotlight files. ↑/↓ enters the list, ↵ runs, ⌘↵ reveals a file in Finder.</li><li>Custom commands as scripts (Bash, Python, AppleScript …), compatible with Raycast Script Commands incl. arguments and output modes. Settings › Search.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Suche wie Raycast: Beim Tippen in der Übersicht erscheint eine Ergebnisliste mit Rechner &amp; Einheiten (3*17, 5 km in mi), Systembefehlen (Sperren, Ruhezustand, Bildschirm aus, Papierkorb leeren, Dunkelmodus, Neustart …), passenden Fenstern und Dateien aus Spotlight. ↑/↓ wechselt in die Liste, ↵ führt aus, ⌘↵ zeigt eine Datei im Finder.</li><li>Eigene Befehle als Skripte (Bash, Python, AppleScript …), kompatibel mit Raycast-Script-Commands inkl. Argumenten und Ausgabe-Modi. Einstellungen › Suche.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.0/krnr-Dock-0.10.0.zip" type="application/octet-stream" sparkle:edSignature="cFsPWCL/z3kQDNfFRobq2Ka3jxbVgD05Xxcxlb+CLJa+6FGwi7mB1SWRnoy5yM8KJQFEls+y1tgCjJvMv6s9Dg==" length="3760424" />
     </item>
   </channel>
 </rss>
