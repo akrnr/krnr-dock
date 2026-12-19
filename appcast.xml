@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.10.3</title>
-      <pubDate>Sat, 19 Dec 2026 12:46:40 +0000</pubDate>
-      <sparkle:version>73</sparkle:version>
-      <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
+      <title>krnr Dock 0.11.0</title>
+      <pubDate>Sat, 19 Dec 2026 13:08:23 +0000</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>File search now works like Spotlight: name matches (word start) first, then content matches, sorted by last used.</li><li>New optional permission Full Disk Access: lets the search find files in OneDrive, Google Drive, iCloud Drive and protected folders. Without it, the result list shows a hint.</li><li>Permissions page and Settings › Search tidied up: more compact, details as tooltips, script format in a help popover.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Dateisuche arbeitet jetzt wie Spotlight: Treffer im Namen (Wortanfang) zuerst, danach Treffer im Inhalt, sortiert nach zuletzt benutzt.</li><li>Neue optionale Berechtigung Festplattenvollzugriff: Damit findet die Suche auch Dateien in OneDrive, Google Drive, iCloud Drive und geschützten Ordnern. Fehlt sie, zeigt die Ergebnisliste einen Hinweis.</li><li>Berechtigungsseite und Einstellungen › Suche aufgeräumt: kompakter, Details als Tooltip, Skript-Format als Hilfe-Popover.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.3/krnr-Dock-0.10.3.zip" type="application/octet-stream" sparkle:edSignature="+MOhKab7oajPuioPlrQoN3Rh4kBneGAOLIpHWedyGBzzzo7i4vmQpPcrnis7Fj4H5NltLry5GT7lbR2L8EMfDQ==" length="3844812" />
+      <description><![CDATA[<ul><li>The switcher can step through windows instead of apps: Settings › Notch › Switcher › “Switches between: Windows”. ⌘Tab then shows all windows, most recent first.</li><li>Dedicated search shortcut – including ⌘Space instead of Spotlight (presets menu next to the shortcut, needs Accessibility).</li><li>Found files get a “Folder” button next to the row that opens their location in Finder.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Switcher kann jetzt durch Fenster statt Apps blättern: Einstellungen › Notch › Switcher › „Wechselt zwischen: Fenster“. ⌘Tab zeigt dann alle Fenster, zuletzt benutzte zuerst.</li><li>Eigenes Tastenkürzel für die Suche – auch ⌘Leertaste statt Spotlight (Vorgaben-Menü neben dem Kürzel, braucht Bedienungshilfen).</li><li>Gefundene Dateien haben neben der Zeile einen Knopf „Ordner“, der den Speicherort im Finder öffnet.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.11.0/krnr-Dock-0.11.0.zip" type="application/octet-stream" sparkle:edSignature="oWUlb/4QLL8cZSlKVg61f2PvyMO6YIfiV4LbnZfHPWBL2ldjKFqh7oNAObuP23gs4ydbjP2ZFYm7QduBfYDBAA==" length="3884154" />
     </item>
   </channel>
 </rss>
