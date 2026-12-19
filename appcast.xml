@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.10.0</title>
-      <pubDate>Sat, 19 Dec 2026 11:43:04 +0000</pubDate>
-      <sparkle:version>57</sparkle:version>
-      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.10.1</title>
+      <pubDate>Sat, 19 Dec 2026 12:13:18 +0000</pubDate>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Raycast-style search: typing in the overview shows a result list with calculator &amp; units (3*17, 5 km in mi), system commands (Lock, Sleep, Display off, Empty Trash, Dark Mode, Restart …), matching windows and Spotlight files. ↑/↓ enters the list, ↵ runs, ⌘↵ reveals a file in Finder.</li><li>Custom commands as scripts (Bash, Python, AppleScript …), compatible with Raycast Script Commands incl. arguments and output modes. Settings › Search.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Suche wie Raycast: Beim Tippen in der Übersicht erscheint eine Ergebnisliste mit Rechner &amp; Einheiten (3*17, 5 km in mi), Systembefehlen (Sperren, Ruhezustand, Bildschirm aus, Papierkorb leeren, Dunkelmodus, Neustart …), passenden Fenstern und Dateien aus Spotlight. ↑/↓ wechselt in die Liste, ↵ führt aus, ⌘↵ zeigt eine Datei im Finder.</li><li>Eigene Befehle als Skripte (Bash, Python, AppleScript …), kompatibel mit Raycast-Script-Commands inkl. Argumenten und Ausgabe-Modi. Einstellungen › Suche.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.0/krnr-Dock-0.10.0.zip" type="application/octet-stream" sparkle:edSignature="cFsPWCL/z3kQDNfFRobq2Ka3jxbVgD05Xxcxlb+CLJa+6FGwi7mB1SWRnoy5yM8KJQFEls+y1tgCjJvMv6s9Dg==" length="3760424" />
+      <description><![CDATA[<ul><li>Fixed a crash when typing in the search (Spotlight file search with a single word).</li><li>File search runs fully in the background, ranks name matches first and hides build, vendor and library folders. Calculations no longer trigger a file search.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Absturz beim Tippen in der Suche behoben (Spotlight-Dateisuche mit einem Suchwort).</li><li>Dateisuche läuft komplett im Hintergrund, zeigt Namens-Treffer zuerst und blendet Build-, Vendor- und Bibliotheksordner aus. Rechnungen lösen keine Dateisuche mehr aus.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.10.1/krnr-Dock-0.10.1.zip" type="application/octet-stream" sparkle:edSignature="NeqB4ko5CPaN7Z1yjYCVaMAtw0venEjEsJF+xiN4v3O5YfUXj6C1e+PCa2WD+VgP+ra0kWakaeGb/qbiD7ZbAw==" length="3776396" />
     </item>
   </channel>
 </rss>
