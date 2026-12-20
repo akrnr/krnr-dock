@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.13.3</title>
-      <pubDate>Sun, 20 Dec 2026 11:52:35 +0000</pubDate>
-      <sparkle:version>84</sparkle:version>
-      <sparkle:shortVersionString>0.13.3</sparkle:shortVersionString>
+      <title>krnr Dock 0.13.4</title>
+      <pubDate>Sun, 20 Dec 2026 14:40:40 +0000</pubDate>
+      <sparkle:version>86</sparkle:version>
+      <sparkle:shortVersionString>0.13.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>“Empty Trash” reports an already empty Trash, waits up to 10 minutes for many files and explains errors clearly (e.g. missing Automation permission – opens the right settings page).</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>„Papierkorb leeren“ meldet einen leeren Papierkorb, wartet bei vielen Dateien bis zu 10 Minuten und erklärt Fehler verständlich (z. B. fehlende Erlaubnis unter Automation – öffnet die passende Einstellung).</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.13.3/krnr-Dock-0.13.3.zip" type="application/octet-stream" sparkle:edSignature="g+AJj/cCa77w6bV53fri82dZ+Ap1S0++RaUl5uP2nHh7zFY3TRGHp0nqCM0zqoWAacOSy1fyEO2SBl+tFJZpDQ==" length="4822697" />
+      <description><![CDATA[<ul><li>The cursor now always starts in the search field when the overview opens – via shortcut, ⌘Tab, hover or click, also after leaving an extension and in the clipboard history.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Der Cursor steht beim Öffnen der Übersicht jetzt immer im Suchfeld – egal ob per Tastenkürzel, ⌘Tab, Hover oder Klick, auch nach dem Verlassen einer Erweiterung und im Zwischenablage-Verlauf.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.13.4/krnr-Dock-0.13.4.zip" type="application/octet-stream" sparkle:edSignature="yih3ybISP8kVh9GxqhBMYpYJsEo0FaozlMK9b7yalqJYTAtPrtEpczlWY5Hqco+1Iys5Z5Ct22ihBcKgie6aBA==" length="4832584" />
     </item>
   </channel>
 </rss>
