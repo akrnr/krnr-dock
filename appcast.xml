@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.13.2</title>
-      <pubDate>Sun, 20 Dec 2026 10:42:33 +0000</pubDate>
-      <sparkle:version>83</sparkle:version>
-      <sparkle:shortVersionString>0.13.2</sparkle:shortVersionString>
+      <title>krnr Dock 0.13.3</title>
+      <pubDate>Sun, 20 Dec 2026 11:52:35 +0000</pubDate>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:shortVersionString>0.13.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Settings › Plugins: after updating krnr Extensions, “update available” kept showing – the installed version is now read fresh.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Einstellungen › Plugins: Nach dem Update von krnr Extensions wurde weiter „Update verfügbar“ angezeigt – die installierte Version wird jetzt frisch gelesen.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.13.2/krnr-Dock-0.13.2.zip" type="application/octet-stream" sparkle:edSignature="c1eiccXD9gfShjw4vR9FTvr82tyUyMi0RTyv98xnzD7C5QWud2M0eeGufHo+WF2ANqTKpkz+E1VkEMqUfGtGCw==" length="4816399" />
+      <description><![CDATA[<ul><li>“Empty Trash” reports an already empty Trash, waits up to 10 minutes for many files and explains errors clearly (e.g. missing Automation permission – opens the right settings page).</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>„Papierkorb leeren“ meldet einen leeren Papierkorb, wartet bei vielen Dateien bis zu 10 Minuten und erklärt Fehler verständlich (z. B. fehlende Erlaubnis unter Automation – öffnet die passende Einstellung).</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.13.3/krnr-Dock-0.13.3.zip" type="application/octet-stream" sparkle:edSignature="g+AJj/cCa77w6bV53fri82dZ+Ap1S0++RaUl5uP2nHh7zFY3TRGHp0nqCM0zqoWAacOSy1fyEO2SBl+tFJZpDQ==" length="4822697" />
     </item>
   </channel>
 </rss>
