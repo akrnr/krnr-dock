@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.13.0</title>
-      <pubDate>Sat, 19 Dec 2026 15:25:41 +0000</pubDate>
-      <sparkle:version>80</sparkle:version>
-      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.13.1</title>
+      <pubDate>Sun, 20 Dec 2026 10:14:44 +0000</pubDate>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>0.13.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Plugins: Raycast-compatible extensions via the optional companion app “krnr Extensions” – install it in Settings › Plugins (signature and checksum are verified).</li><li>Extension commands appear in the search; their UI (lists, details, actions with ⌘K) is rendered natively in the overview.</li><li>Add extensions from a folder or from the Raycast store (built locally from the public source); per-extension settings, passwords in the Keychain.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Plugins: Raycast-kompatible Erweiterungen über die optionale Begleit-App „krnr Extensions“ – installierbar in Einstellungen › Plugins (Signatur und Prüfsumme werden geprüft).</li><li>Befehle der Erweiterungen erscheinen in der Suche; die Oberfläche (Listen, Details, Aktionen mit ⌘K) wird nativ in der Übersicht gezeigt.</li><li>Erweiterungen aus einem Ordner oder aus dem Raycast-Store (lokal aus dem öffentlichen Quellcode gebaut) hinzufügen; Einstellungen je Erweiterung, Passwörter im Schlüsselbund.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.13.0/krnr-Dock-0.13.0.zip" type="application/octet-stream" sparkle:edSignature="MuHtQNi7egouHCZKP5grhCuXGLrUIoLjnW0qmT8fzGofA3upTxeoFf/8q9nh3PViifd0tzLnOXDCpklLUKxOCA==" length="4801008" />
+      <description><![CDATA[<ul><li>Fixed high CPU usage: krnr Dock and krnr Extensions kept asking each other for the extension list in an endless loop.</li><li>Sleep: when the Mac sleeps, the displays turn off or the session is locked, all timers pause (clipboard, badges, window fallback) and open panels close.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Hohe CPU-Last behoben: krnr Dock und krnr Extensions fragten sich gegenseitig endlos nach der Liste der Erweiterungen.</li><li>Ruhezustand: Bei Schlaf, ausgeschaltetem Bildschirm oder Sperre pausieren alle Takte (Zwischenablage, Badges, Fenster-Rückfall) und offene Fenster schließen sich.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.13.1/krnr-Dock-0.13.1.zip" type="application/octet-stream" sparkle:edSignature="1PRFlmPy430AI6cHAxc1n+mP2k6ylyV8qmlow+j9FomghwJ2NzvdhamIT11WWVNz5N0uKZrZJDqvG1Nwbsr3Cg==" length="4813371" />
     </item>
   </channel>
 </rss>
