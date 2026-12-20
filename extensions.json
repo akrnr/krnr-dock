@@ -1,16 +1,16 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minDock": "0.13.0",
   "assets": {
     "arm64": {
-      "url": "https://github.com/akrnr/krnr-dock/releases/download/extensions-v0.1.1/krnr-Extensions-0.1.1-arm64.zip",
-      "sha256": "92f176ed02636ffd9f741956d882ecba0188c7d5eafe619b86b9776518f2e0f1",
-      "size": 44317442
+      "url": "https://github.com/akrnr/krnr-dock/releases/download/extensions-v0.1.2/krnr-Extensions-0.1.2-arm64.zip",
+      "sha256": "9960ff442025e09cb3d158bd305391d3971bd0032f038f0e3e6961fbd8b4e2f2",
+      "size": 44317528
     },
     "x86_64": {
-      "url": "https://github.com/akrnr/krnr-dock/releases/download/extensions-v0.1.1/krnr-Extensions-0.1.1-x86_64.zip",
-      "sha256": "bbeb92cc5819fa3ed7ef2e52fcc251c8ae68a48db8e472a200796a06ae1b5a84",
-      "size": 46735235
+      "url": "https://github.com/akrnr/krnr-dock/releases/download/extensions-v0.1.2/krnr-Extensions-0.1.2-x86_64.zip",
+      "sha256": "33266311eab70a02c8ce77b2c2e66d93c140fafb0744bab4e5d7b8d018d390c5",
+      "size": 46735367
     }
   }
 }
