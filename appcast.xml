@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.13.4</title>
-      <pubDate>Sun, 20 Dec 2026 14:40:40 +0000</pubDate>
-      <sparkle:version>86</sparkle:version>
-      <sparkle:shortVersionString>0.13.4</sparkle:shortVersionString>
+      <title>krnr Dock 0.14.0</title>
+      <pubDate>Mon, 21 Dec 2026 07:06:12 +0000</pubDate>
+      <sparkle:version>89</sparkle:version>
+      <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The cursor now always starts in the search field when the overview opens – via shortcut, ⌘Tab, hover or click, also after leaving an extension and in the clipboard history.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Der Cursor steht beim Öffnen der Übersicht jetzt immer im Suchfeld – egal ob per Tastenkürzel, ⌘Tab, Hover oder Klick, auch nach dem Verlassen einer Erweiterung und im Zwischenablage-Verlauf.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.13.4/krnr-Dock-0.13.4.zip" type="application/octet-stream" sparkle:edSignature="yih3ybISP8kVh9GxqhBMYpYJsEo0FaozlMK9b7yalqJYTAtPrtEpczlWY5Hqco+1Iys5Z5Ct22ihBcKgie6aBA==" length="4832584" />
+      <description><![CDATA[<ul><li>Safari (and other system apps in the cryptex) shows up in the search again.</li><li>Paste, copy, cut and select all (⌘V/⌘C/⌘X/⌘A) now work in all settings text fields.</li><li>Plugin settings save while typing with confirmation; token fields have a paste button and a show toggle.</li><li>Custom display names and search names per plugin command (e.g. “CRM”) – case-insensitive, partial matches; kept across updates.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Safari (und andere System-Apps im Cryptex) wird in der Suche wieder gefunden.</li><li>Einfügen, Kopieren, Ausschneiden und Alles auswählen (⌘V/⌘C/⌘X/⌘A) funktionieren jetzt in allen Textfeldern der Einstellungen.</li><li>Plugin-Einstellungen: speichern beim Tippen mit Bestätigung, Token-Felder mit Einfügen-Knopf und Anzeigen-Schalter.</li><li>Eigene Anzeigenamen und Suchnamen je Plugin-Befehl (z. B. „CRM“) – Groß/Klein egal, auch Teiltreffer; bleiben bei Updates erhalten.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.0/krnr-Dock-0.14.0.zip" type="application/octet-stream" sparkle:edSignature="cIZDDHSDC26WBqQQyRoDjJ+THNDWY3mRX85RnJ11FQ6/gjrnvceL0dlFfcZvLnmLDHBl3+Ao3duJvLmj711hDQ==" length="4889376" />
     </item>
   </channel>
 </rss>
