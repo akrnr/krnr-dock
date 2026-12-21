@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.14.2</title>
-      <pubDate>Mon, 21 Dec 2026 07:36:33 +0000</pubDate>
-      <sparkle:version>91</sparkle:version>
-      <sparkle:shortVersionString>0.14.2</sparkle:shortVersionString>
+      <title>krnr Dock 0.14.3</title>
+      <pubDate>Mon, 21 Dec 2026 07:59:21 +0000</pubDate>
+      <sparkle:version>98</sparkle:version>
+      <sparkle:shortVersionString>0.14.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Plugin details: without text the metadata fills the whole detail pane (no more empty space); with text it gets up to half the height instead of a narrow strip.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Plugin-Details: Ohne Text füllen die Metadaten den ganzen Detailbereich (kein leerer Platz mehr); mit Text bekommen sie bis zur halben Höhe statt eines schmalen Streifens.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.2/krnr-Dock-0.14.2.zip" type="application/octet-stream" sparkle:edSignature="NXElz8gz8xKeCxCn2bfeYjWBRtvPK1poX89bh5h3Crq7Q1ubzsSVN0Uw/F10fTFci16mQctpM8X2kx7uRvroCA==" length="4905397" />
+      <description><![CDATA[<ul><li>Opening the overview via keyboard shortcut is now instant – no fade-in animation, the cursor is in the search field right away (hover keeps the smooth animation).</li><li>Faster opening: the interface is reused and prewarmed after launch; window list, badges, AI usage and the Full Disk Access check load after the first frame.</li><li>The app list is prepared in the background and briefly cached – no rescanning of the Applications folders on every open (saves CPU and virus-scanner work).</li><li>The clipboard window also opens instantly.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Per Tastenkürzel öffnet die Übersicht jetzt sofort – ohne Einblend-Animation, der Cursor steht gleich im Suchfeld (Hover behält die weiche Animation).</li><li>Schneller beim Öffnen: Oberfläche wird wiederverwendet und nach dem Start vorgeladen; Fensterliste, Badges, KI-Verbrauch und Festplattenzugriff-Prüfung laden erst nach dem ersten Bild.</li><li>App-Liste wird im Hintergrund vorbereitet und kurz zwischengespeichert – kein Durchsuchen der Programme-Ordner bei jedem Öffnen (schont CPU und Virenscanner).</li><li>Zwischenablage-Fenster öffnet ebenfalls sofort.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.3/krnr-Dock-0.14.3.zip" type="application/octet-stream" sparkle:edSignature="WJYNWWSd6g2CcF6Q8e1efWfuEWMbbn0hHRrMIgz2Ricv7C58Sc7UOcdKUp6UopfSTYn322DGHuA8w+BwlbSMBg==" length="4931608" />
     </item>
   </channel>
 </rss>
