@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.14.1</title>
-      <pubDate>Mon, 21 Dec 2026 07:21:50 +0000</pubDate>
-      <sparkle:version>90</sparkle:version>
-      <sparkle:shortVersionString>0.14.1</sparkle:shortVersionString>
+      <title>krnr Dock 0.14.2</title>
+      <pubDate>Mon, 21 Dec 2026 07:36:33 +0000</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>0.14.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Safer clipboard history: the Keychain key is never replaced when it is briefly unreadable (e.g. locked keychain) – the history is kept and loaded after unlocking.</li><li>On quit (also for updates) the history is saved immediately; unreadable files are backed up instead of overwritten.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Zwischenablage-Verlauf sicherer: Der Schlüssel im Schlüsselbund wird nie mehr ersetzt, wenn er kurz nicht lesbar ist (z. B. gesperrter Schlüsselbund) – der Verlauf bleibt erhalten und wird nach dem Entsperren geladen.</li><li>Beim Beenden (auch für Updates) wird der Verlauf sofort gespeichert; nicht lesbare Dateien werden gesichert statt überschrieben.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.1/krnr-Dock-0.14.1.zip" type="application/octet-stream" sparkle:edSignature="TjrrP0Yybz6jq1d/mN1eipsz4sIBhQUaiynP/HUWK6S7yE4eUy3uq8E0CzHL37Plq/pQQN+BYZmJRxjwvNaFAg==" length="4893832" />
+      <description><![CDATA[<ul><li>Plugin details: without text the metadata fills the whole detail pane (no more empty space); with text it gets up to half the height instead of a narrow strip.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Plugin-Details: Ohne Text füllen die Metadaten den ganzen Detailbereich (kein leerer Platz mehr); mit Text bekommen sie bis zur halben Höhe statt eines schmalen Streifens.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.2/krnr-Dock-0.14.2.zip" type="application/octet-stream" sparkle:edSignature="NXElz8gz8xKeCxCn2bfeYjWBRtvPK1poX89bh5h3Crq7Q1ubzsSVN0Uw/F10fTFci16mQctpM8X2kx7uRvroCA==" length="4905397" />
     </item>
   </channel>
 </rss>
