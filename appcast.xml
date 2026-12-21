@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.14.3</title>
-      <pubDate>Mon, 21 Dec 2026 07:59:21 +0000</pubDate>
-      <sparkle:version>98</sparkle:version>
-      <sparkle:shortVersionString>0.14.3</sparkle:shortVersionString>
+      <title>krnr Dock 0.14.4</title>
+      <pubDate>Mon, 21 Dec 2026 11:40:06 +0000</pubDate>
+      <sparkle:version>100</sparkle:version>
+      <sparkle:shortVersionString>0.14.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Opening the overview via keyboard shortcut is now instant – no fade-in animation, the cursor is in the search field right away (hover keeps the smooth animation).</li><li>Faster opening: the interface is reused and prewarmed after launch; window list, badges, AI usage and the Full Disk Access check load after the first frame.</li><li>The app list is prepared in the background and briefly cached – no rescanning of the Applications folders on every open (saves CPU and virus-scanner work).</li><li>The clipboard window also opens instantly.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Per Tastenkürzel öffnet die Übersicht jetzt sofort – ohne Einblend-Animation, der Cursor steht gleich im Suchfeld (Hover behält die weiche Animation).</li><li>Schneller beim Öffnen: Oberfläche wird wiederverwendet und nach dem Start vorgeladen; Fensterliste, Badges, KI-Verbrauch und Festplattenzugriff-Prüfung laden erst nach dem ersten Bild.</li><li>App-Liste wird im Hintergrund vorbereitet und kurz zwischengespeichert – kein Durchsuchen der Programme-Ordner bei jedem Öffnen (schont CPU und Virenscanner).</li><li>Zwischenablage-Fenster öffnet ebenfalls sofort.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.3/krnr-Dock-0.14.3.zip" type="application/octet-stream" sparkle:edSignature="WJYNWWSd6g2CcF6Q8e1efWfuEWMbbn0hHRrMIgz2Ricv7C58Sc7UOcdKUp6UopfSTYn322DGHuA8w+BwlbSMBg==" length="4931608" />
+      <description><![CDATA[<ul><li>Plugins: the shortcuts in the footer (e.g. “Open in Browser ↵”, “Actions ⌘K”) can now be clicked too.</li><li>Plugins: the actions list (⌘K) scrolls, clearly shows the selection (marker + highlight), follows the arrow keys and wraps around; click or ↵ runs the action.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Plugins: Die Kürzel in der Fußzeile (z. B. „In Browser öffnen ↵“, „Aktionen ⌘K“) sind jetzt auch klickbar.</li><li>Plugins: Die Aktionen-Liste (⌘K) ist scrollbar, zeigt die Auswahl deutlich an (Markierung + Hervorhebung), folgt den Pfeiltasten und springt am Ende wieder an den Anfang; Klick oder ↵ führt aus.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.4/krnr-Dock-0.14.4.zip" type="application/octet-stream" sparkle:edSignature="O3FZhluPld9MaQY8Fr+UHIy3NiXnh5q1P5ZTs5/Pp4bT3ob00Sp4tr6pJmu4N14vcQzIT9EEp648JVMD/f/0AQ==" length="4970096" />
     </item>
   </channel>
 </rss>
