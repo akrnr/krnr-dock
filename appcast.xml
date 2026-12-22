@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.14.4</title>
-      <pubDate>Mon, 21 Dec 2026 11:40:06 +0000</pubDate>
-      <sparkle:version>100</sparkle:version>
-      <sparkle:shortVersionString>0.14.4</sparkle:shortVersionString>
+      <title>krnr Dock 0.15.0</title>
+      <pubDate>Tue, 22 Dec 2026 06:51:53 +0000</pubDate>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Plugins: the shortcuts in the footer (e.g. “Open in Browser ↵”, “Actions ⌘K”) can now be clicked too.</li><li>Plugins: the actions list (⌘K) scrolls, clearly shows the selection (marker + highlight), follows the arrow keys and wraps around; click or ↵ runs the action.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Plugins: Die Kürzel in der Fußzeile (z. B. „In Browser öffnen ↵“, „Aktionen ⌘K“) sind jetzt auch klickbar.</li><li>Plugins: Die Aktionen-Liste (⌘K) ist scrollbar, zeigt die Auswahl deutlich an (Markierung + Hervorhebung), folgt den Pfeiltasten und springt am Ende wieder an den Anfang; Klick oder ↵ führt aus.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.14.4/krnr-Dock-0.14.4.zip" type="application/octet-stream" sparkle:edSignature="O3FZhluPld9MaQY8Fr+UHIy3NiXnh5q1P5ZTs5/Pp4bT3ob00Sp4tr6pJmu4N14vcQzIT9EEp648JVMD/f/0AQ==" length="4970096" />
+      <description><![CDATA[<ul><li>Quicklinks: type a keyword and open it directly, e.g. “jira ABC-123” or “gh akrnr/dockfix”. Set them up in Settings › Search with {query} as placeholder; targets are web addresses, app links or folders.</li><li>Search: apps that match always show their name, including running ones. The result list also gets a bit more room.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Schnelllinks: Kürzel tippen und direkt öffnen, z. B. „jira ABC-123“ oder „gh akrnr/dockfix“. Einrichten in Einstellungen › Suche, mit {query} als Platzhalter; Ziele sind Web-Adressen, App-Links oder Ordner.</li><li>Suche: Gefundene Apps zeigen immer ihren Namen, auch die geöffneten. Die Ergebnisliste hat dafür etwas mehr Platz.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.15.0/krnr-Dock-0.15.0.zip" type="application/octet-stream" sparkle:edSignature="EWdZAAtTwEbV2iCHvaramYeJ/j2r6yo5d7O7+7baYCLIz6bszRR+PsMn9klSPH/+cMqVK7rJjfFQZzlC+lP1DA==" length="5032567" />
     </item>
   </channel>
 </rss>
