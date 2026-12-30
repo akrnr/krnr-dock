@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.15.1</title>
-      <pubDate>Wed, 23 Dec 2026 14:53:20 +0000</pubDate>
-      <sparkle:version>103</sparkle:version>
-      <sparkle:shortVersionString>0.15.1</sparkle:shortVersionString>
+      <title>krnr Dock 0.16.0</title>
+      <pubDate>Wed, 30 Dec 2026 12:23:41 +0000</pubDate>
+      <sparkle:version>105</sparkle:version>
+      <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>App search now knows alternative names: English and German name, macOS search terms and vendor keywords, whatever the system language (“einstellungen” or “preferences” finds System Settings, “browser” finds Safari).</li><li>“settings” now preselects System Settings instead of krnr Dock&#x27;s own settings; in general the best matching app is preselected.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>App-Suche kennt jetzt auch Alternativnamen: englischer und deutscher Name, macOS-Suchbegriffe und Stichwörter der Hersteller – egal in welcher Systemsprache („einstellungen“ oder „preferences“ findet die Systemeinstellungen, „browser“ findet Safari).</li><li>„settings“ wählt jetzt die Systemeinstellungen vor statt der Einstellungen von krnr Dock; generell ist der beste App-Treffer vorausgewählt.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.15.1/krnr-Dock-0.15.1.zip" type="application/octet-stream" sparkle:edSignature="XnM7SAB/locc3SQt31v/0HDCup1t3yRuN1bgpTEjRKM+vzpMNLU7ztuf24QSjXiIk3rWZOWO2ZPURxIq4J85DQ==" length="5071917" />
+      <description><![CDATA[<ul><li>The Spotlight key (magnifying glass, F4) can now open krnr Dock, on the MacBook and on external Apple keyboards. Turn it on in Settings next to the search shortcut; no extra permission needed. When krnr Dock quits, the key belongs to Spotlight again.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Die Spotlight-Taste (Lupe, F4) kann jetzt krnr Dock öffnen, am MacBook und auf externen Apple-Tastaturen. Einschalten in den Einstellungen beim Tastenkürzel für die Suche; braucht keine zusätzliche Berechtigung. Beim Beenden gehört die Taste wieder Spotlight.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.16.0/krnr-Dock-0.16.0.zip" type="application/octet-stream" sparkle:edSignature="psFnUvXWzcHNjyhMO2MMNtoCdwoDVES1zG8FHJ+9w151UuftuC7shx2OCfoPtAS5elxyaSRorc7+XJ1We24TAQ==" length="5085964" />
     </item>
   </channel>
 </rss>
