@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.16.0</title>
-      <pubDate>Wed, 30 Dec 2026 12:23:41 +0000</pubDate>
-      <sparkle:version>105</sparkle:version>
-      <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.16.1</title>
+      <pubDate>Thu, 31 Dec 2026 06:17:48 +0000</pubDate>
+      <sparkle:version>106</sparkle:version>
+      <sparkle:shortVersionString>0.16.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The Spotlight key (magnifying glass, F4) can now open krnr Dock, on the MacBook and on external Apple keyboards. Turn it on in Settings next to the search shortcut; no extra permission needed. When krnr Dock quits, the key belongs to Spotlight again.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Die Spotlight-Taste (Lupe, F4) kann jetzt krnr Dock öffnen, am MacBook und auf externen Apple-Tastaturen. Einschalten in den Einstellungen beim Tastenkürzel für die Suche; braucht keine zusätzliche Berechtigung. Beim Beenden gehört die Taste wieder Spotlight.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.16.0/krnr-Dock-0.16.0.zip" type="application/octet-stream" sparkle:edSignature="psFnUvXWzcHNjyhMO2MMNtoCdwoDVES1zG8FHJ+9w151UuftuC7shx2OCfoPtAS5elxyaSRorc7+XJ1We24TAQ==" length="5085964" />
+      <description><![CDATA[<ul><li>Spotlight key (magnifying glass, F4): second method for Macs where the remapping has no effect. It catches the key directly, using the Accessibility permission you already granted.</li><li>New next to it: “Test key” shows what the keyboard sends and copies a short report.</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Spotlight-Taste (Lupe, F4): zweiter Weg für Macs, auf denen die Umleitung nicht greift. Er fängt die Taste direkt ab und nutzt die schon erteilten Bedienungshilfen.</li><li>Neu daneben: „Taste testen“ zeigt, was die Tastatur sendet, und kopiert einen kurzen Bericht.</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.16.1/krnr-Dock-0.16.1.zip" type="application/octet-stream" sparkle:edSignature="9m/C2UgnU4EvTQPNbFfhTaikxm+MkLOAbIOXRh34dqQQdBVxBsD/E5Tv1gon8EHgjaAXTsc1C5ajm7FayFG3BQ==" length="5112311" />
     </item>
   </channel>
 </rss>
