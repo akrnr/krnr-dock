@@ -3,14 +3,14 @@
   <channel>
     <title>krnr Dock</title>
     <item>
-      <title>krnr Dock 0.17.0</title>
-      <pubDate>Thu, 31 Dec 2026 14:02:15 +0000</pubDate>
-      <sparkle:version>107</sparkle:version>
-      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+      <title>krnr Dock 0.17.1</title>
+      <pubDate>Fri, 01 Jan 2027 09:08:52 +0000</pubDate>
+      <sparkle:version>109</sparkle:version>
+      <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>New “Aurora” color theme in light and dark, as in krnr Browser for iPad and iPhone: a soft gradient with frosted fields and a violet accent. Turn it on in Settings › General › Colors; applies to the overview, search, plugins, clipboard, side bar and taskbar.</li></ul>]]></description>
-      <description xml:lang="de"><![CDATA[<ul><li>Neues Farbschema „Aurora“ in Hell und Dunkel, wie in krnr Browser für iPad und iPhone: sanfter Farbverlauf mit Milchglas-Feldern und violettem Akzent. Einschalten in Einstellungen › Allgemein › Farbschema; gilt für Übersicht, Suche, Plugins, Zwischenablage, Seitenleiste und Taskleiste.</li></ul>]]></description>
-      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.17.0/krnr-Dock-0.17.0.zip" type="application/octet-stream" sparkle:edSignature="gqFtLZQ1JRYwjAo++tsLKoh6Zj09ftj1d1CylqMCPxo7JvfE8nrqMaoq2sHXrEpzDXiJnf+laooWCn51k9AyDA==" length="5143060" />
+      <description><![CDATA[<ul><li>Updater: Sparkle 2.11.2 with the latest security fixes (previously 2.11.0).</li></ul>]]></description>
+      <description xml:lang="de"><![CDATA[<ul><li>Update-Funktion: Sparkle 2.11.2 mit den aktuellen Sicherheitskorrekturen (vorher 2.11.0).</li></ul>]]></description>
+      <enclosure url="https://github.com/akrnr/krnr-dock/releases/download/v0.17.1/krnr-Dock-0.17.1.zip" type="application/octet-stream" sparkle:edSignature="NN/4wTOlQFmTqRgpiulYdDl5sdiVK91PLn390hPnrzQ9h4Jip5VK8ETFvQc2MPHwUHsfbDL73TlU5tWzrd9VDA==" length="5153403" />
     </item>
   </channel>
 </rss>
